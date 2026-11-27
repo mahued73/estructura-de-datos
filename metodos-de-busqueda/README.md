@@ -86,6 +86,6 @@ En la columna de promedio se supone que, cuando la clave está presente, todas l
 
 ## Reporte y capturas
 
-- [Reporte en PDF](https://github.com/mahued73/estructura-de-datos/blob/main/metodos-de-busqueda/reporte/Estructura_de_Datos_Metodos_de_Busqueda_20261129_AhuedCortes_M.pdf)
+- [Reporte en PDF](https://github.com/mahued73/estructura-de-datos/blob/main/metodos-de-busqueda/reporte/Estructura_de_Datos_Metodos_de_Busqueda_20261129_Equipo.pdf)
 - [Ejecución de la búsqueda secuencial en VS Code](https://github.com/mahued73/estructura-de-datos/blob/main/metodos-de-busqueda/evidencias/Evidencia_VSCode_Busqueda_Secuencial.jpg)
 - [Ejecución de la búsqueda binaria en VS Code](https://github.com/mahued73/estructura-de-datos/blob/main/metodos-de-busqueda/evidencias/Evidencia_VSCode_Busqueda_Binaria.jpg)

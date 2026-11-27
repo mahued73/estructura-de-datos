@@ -12,4 +12,4 @@ Prácticas de Estructura de Datos.
 
 - [QuickSort y ShellSort](quicksort-shellsort/): Tarea 2 de la unidad 5. Incluye código Java, comparativa, capturas de ejecución y [reporte en PDF](quicksort-shellsort/reporte/Estructura_de_Datos_Tarea_02_Unidad_05_20261122_AhuedCortes_M.pdf).
 
-- [Métodos de búsqueda](metodos-de-busqueda/). Prácticas de búsqueda secuencial y binaria de la Unidad 6, con fuentes Java, capturas y [reporte en PDF](metodos-de-busqueda/reporte/Estructura_de_Datos_Metodos_de_Busqueda_20261129_AhuedCortes_M.pdf).
+- [Métodos de búsqueda](metodos-de-busqueda/). Prácticas de búsqueda secuencial y binaria de la Unidad 6, con fuentes Java, capturas y [reporte en PDF](metodos-de-busqueda/reporte/Estructura_de_Datos_Metodos_de_Busqueda_20261129_Equipo.pdf).
