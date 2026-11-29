@@ -4,7 +4,7 @@ Proyecto integrador de Estructura de Datos. El programa carga 10 000 productos e
 
 ## Informe y capturas
 
-- [Informe del proyecto en PDF](https://raw.githubusercontent.com/mahued73/estructura-de-datos/main/mini-buscador/reporte/Estructura_de_Datos_Proyecto_Integrador_MiniBuscador_20261202.pdf)
+- [Ver el informe del proyecto en GitHub](reporte/Estructura_de_Datos_Proyecto_Integrador_MiniBuscador_20261202.pdf)
 - [Captura de la tabla hash en Visual Studio Code](https://raw.githubusercontent.com/mahued73/estructura-de-datos/main/mini-buscador/evidencias/tabla-hash-vscode.jpg). Se ve cómo se calcula el índice inicial y cómo avanza la inserción si la casilla está ocupada.
 - [Captura del duelo de búsquedas en Visual Studio Code](https://raw.githubusercontent.com/mahued73/estructura-de-datos/main/mini-buscador/evidencias/duelo-vscode.jpg). La consola reúne los resultados con `TAM = 15013` y `TAM = 10007`.
 
