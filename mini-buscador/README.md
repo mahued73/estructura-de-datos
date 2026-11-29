@@ -4,9 +4,9 @@ Proyecto integrador de Estructura de Datos. El programa carga 10 000 productos e
 
 ## Informe y capturas
 
-- [Informe del proyecto en PDF](reporte/Estructura_de_Datos_Proyecto_Integrador_MiniBuscador_20261202.pdf)
-- [Captura de la tabla hash en Visual Studio Code](evidencias/tabla-hash-vscode.jpg). Se ve cómo se calcula el índice inicial y cómo avanza la inserción si la casilla está ocupada.
-- [Captura del duelo de búsquedas en Visual Studio Code](evidencias/duelo-vscode.jpg). La consola reúne los resultados con `TAM = 15013` y `TAM = 10007`.
+- [Informe del proyecto en PDF](https://raw.githubusercontent.com/mahued73/estructura-de-datos/main/mini-buscador/reporte/Estructura_de_Datos_Proyecto_Integrador_MiniBuscador_20261202.pdf)
+- [Captura de la tabla hash en Visual Studio Code](https://raw.githubusercontent.com/mahued73/estructura-de-datos/main/mini-buscador/evidencias/tabla-hash-vscode.jpg). Se ve cómo se calcula el índice inicial y cómo avanza la inserción si la casilla está ocupada.
+- [Captura del duelo de búsquedas en Visual Studio Code](https://raw.githubusercontent.com/mahued73/estructura-de-datos/main/mini-buscador/evidencias/duelo-vscode.jpg). La consola reúne los resultados con `TAM = 15013` y `TAM = 10007`.
 
 ## Compilar y ejecutar
 
@@ -25,7 +25,7 @@ java -cp out Main
 
 ## Repetir la prueba con una tabla más pequeña
 
-En [TablaHash.java](src/TablaHash.java), cambia `TAM` de `15013` a `10007`. Vuelve a compilar, inicia el programa y repite la carga y las consultas con los mismos códigos. Así puedes comparar las dos ejecuciones con los mismos datos.
+En [TablaHash.java](https://raw.githubusercontent.com/mahued73/estructura-de-datos/main/mini-buscador/src/TablaHash.java), cambia `TAM` de `15013` a `10007`. Vuelve a compilar, inicia el programa y repite la carga y las consultas con los mismos códigos. Así puedes comparar las dos ejecuciones con los mismos datos.
 
 | Tamaño de la tabla | Productos guardados | Colisiones durante la carga |
 | ---: | ---: | ---: |
@@ -36,7 +36,7 @@ Con `TAM = 10007` quedaron siete casillas libres. Al cambiar el tamaño también
 
 ## Archivos del programa
 
-- [Producto.java](src/Producto.java) guarda el código, el nombre y el precio.
-- [TablaHash.java](src/TablaHash.java) calcula el índice y recorre las casillas para insertar o buscar productos.
-- [Main.java](src/Main.java) carga los datos, muestra el menú y mide las búsquedas con `System.nanoTime()`.
+- [Producto.java](https://raw.githubusercontent.com/mahued73/estructura-de-datos/main/mini-buscador/src/Producto.java) guarda el código, el nombre y el precio.
+- [TablaHash.java](https://raw.githubusercontent.com/mahued73/estructura-de-datos/main/mini-buscador/src/TablaHash.java) calcula el índice y recorre las casillas para insertar o buscar productos.
+- [Main.java](https://raw.githubusercontent.com/mahued73/estructura-de-datos/main/mini-buscador/src/Main.java) carga los datos, muestra el menú y mide las búsquedas con `System.nanoTime()`.
 
